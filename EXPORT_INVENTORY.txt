@@ -1,6 +1,6 @@
 EXPORT INVENTORY (complete clean GitHub source export)
-files=34337
-hashed_files=34334
-hashed_bytes=308855971
+files=152
+hashed_files=149
+hashed_bytes=1828729
 metadata=EXPORT_MANIFEST.sha256, EXPORT_MANIFEST.sha256.sha256, EXPORT_INVENTORY.txt
 source files were not deleted or moved
