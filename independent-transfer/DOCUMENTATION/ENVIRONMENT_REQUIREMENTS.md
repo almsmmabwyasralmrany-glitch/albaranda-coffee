@@ -1,0 +1,3 @@
+# متطلبات البيئة
+الأسماء التي يقرأها الكود تشمل `DATABASE_URL`, `JWT_SECRET`, `VITE_APP_ID`, `OAUTH_SERVER_URL`, `VITE_OAUTH_PORTAL_URL`, `OWNER_OPEN_ID`, `OWNER_NAME`, `ADMIN_EMAIL`, `BUILT_IN_FORGE_API_URL`, `BUILT_IN_FORGE_API_KEY`, `VITE_FRONTEND_FORGE_API_URL`, و`VITE_FRONTEND_FORGE_API_KEY`. القيم غير موجودة في الحزمة.
+يجب إنشاء OAuth مستقل وتسجيل redirect URI واستبدال Manus Storage/Forge وMaps Proxy وCDN. لا تضع أسرار الخادم في المتصفح. ظهر `VITE_FRONTEND_FORGE_API_KEY` كاعتماد أمامي؛ لم تتوفر صلاحية لوحة Forge للتحقق من قيوده، ويجب فحص allowlist والصلاحيات والحدود والاستهلاك قبل النشر.

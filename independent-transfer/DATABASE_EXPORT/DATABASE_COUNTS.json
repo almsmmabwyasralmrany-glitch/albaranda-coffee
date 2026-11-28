@@ -1,0 +1,25 @@
+{
+  "access": "read_only_success",
+  "server_version": "8.0.11",
+  "database_name_recorded": true,
+  "database_name": "mCZTixsTYMfWSe6Z5cNzAV",
+  "tables": {
+    "booking_status_history": 0,
+    "bookings": 0,
+    "business_hours": 0,
+    "categories": 0,
+    "media_assets": 1,
+    "order_items": 1,
+    "order_status_history": 1,
+    "orders": 1,
+    "product_extras": 0,
+    "product_sizes": 0,
+    "products": 9,
+    "site_settings": 10,
+    "users": 1
+  },
+  "total_rows": 23,
+  "full_export": false,
+  "withheld_tables": ["users", "orders", "order_items", "order_status_history", "bookings", "booking_status_history"],
+  "reason": "privacy and credential/session safety; counts retained, data export requires a separate protected approval"
+}
